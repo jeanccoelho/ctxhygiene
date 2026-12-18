@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ctxhygiene"
+version = "0.1.0"
+description = "Context hygiene for coding agents: see where your tokens go and lint the memories, rules and skills you feed them. Local and offline."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "ctxhygiene contributors" }]
+keywords = ["claude-code", "cursor", "llm", "tokens", "context", "agents", "lint"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+ctxhygiene = "ctxhygiene.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ctxhygiene"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
