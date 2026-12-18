@@ -7,7 +7,8 @@ Same work, fewer tokens. Fewer tokens per unit of work means less compute per ta
 matters beyond any single bill.
 
 ```bash
-uv tool install ctxhygiene     # or: pipx install ctxhygiene
+uv tool install git+https://github.com/jeanccoelho/ctxhygiene   # or: pipx install git+https://...
+# (not on PyPI yet)
 ctxhygiene audit
 ctxhygiene lint ~/code/my-project
 ```
